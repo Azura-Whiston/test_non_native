@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Hydra Habits",
+    "slug": "hydra-habits",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "splash": {
+      "backgroundColor": "#0f172a"
+    }
+  }
+}
